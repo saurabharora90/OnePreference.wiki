@@ -8,5 +8,7 @@ theme for the `OnePreferenceActivity`
 You can also control the title, back arrow and the up state for the toolbar. The `OnePreferenceHelper`provides multiple methods to launch the `OnePreferenceActivity`
 
 * `static void startActivity(@XmlRes int headerRes, String title, Activity callingActivity)`: Allows you to set the title of the page that will be displayed on the toolbar
+
 * `static void startActivity(@XmlRes int headerRes, String title, boolean showBack, Activity callingActivity)`: Set the title and control the visibility of the back arrow (uses `ActionBar#setDisplayHomeAsUpEnabled(true)`).
+
 * `static void startActivity(@XmlRes int headerRes, String title, boolean showBack, @DrawableRes int upIcon, Activity callingActivity)`: Allows you to set the title, show the back arrow and customise the up navigation icon
